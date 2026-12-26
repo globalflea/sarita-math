@@ -1,0 +1,30 @@
+Sarita Math
+Copyright 2026 the Sarita project authors
+
+The function regularized_incomplete_beta in src/distributions/special.rs (not beta_fraction, which it calls):
+Derived from incbeta by Lewis Van Winkle (https://github.com/codeplea/incbeta),
+Copyright (C) 2016, 2017 Lewis Van Winkle, Zlib (LICENSES/incbeta.txt).
+Changed: this is an altered version, not the original software: rewritten in Rust, with another way to sum the continued fraction.
+
+The conventions for business days and the rules of the New York calendar in src/quant/market_calendar.rs:
+Derived from QuantLib, businessdayconvention.hpp, calendar.cpp and calendars/unitedstates.cpp in ql/time/ (https://github.com/lballabio/QuantLib),
+Copyright (C) 2000, 2001, 2002, 2003 RiskMap srl
+Copyright (C) 2003, 2004, 2005, 2006, 2007 StatPro Italia srl
+Copyright (C) 2004, 2005 Ferdinando Ametrano
+Copyright (C) 2004 Jeff Yu
+Copyright (C) 2006 Piter Dias
+Copyright (C) 2014 Paolo Mazzocchi
+Copyright (C) 2017 Peter Caspers
+Copyright (C) 2017 Oleg Kulkov
+Copyright (C) 2020 Leonardo Arcari
+Copyright (C) 2020 Kline s.r.l.
+Copyright (C) 2023 Skandinaviska Enskilda Banken AB (publ)
+Copyright (C) 2024 Dirk Eddelbuettel
+BSD-3-Clause (LICENSES/quantlib.txt).
+Changed: rewritten from C++ in Rust; Easter by formula, without the rules for early years and special closings.
+
+Acknowledgements (courtesy mentions, not licence notices):
+- The coefficients in the function standard_normal_quantile, src/distributions/normal.rs, are those of Peter J. Acklam's
+algorithm for the inverse normal cumulative distribution function.
+- The nodes and weights in src/calculus/quadrature.rs are those of the 15-point Gauss-Kronrod rule as in QUADPACK, by
+R. Piessens, E. de Doncker-Kapenga, C. W. Überhuber and D. K. Kahaner, which is in the public domain.

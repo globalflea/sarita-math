@@ -1,0 +1,56 @@
+[package]
+name = "sarita-math"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+authors = ["globalflea <globalflea@users.noreply.github.com>"]
+description = "Numerical and quantitative mathematics library in modern idiomatic Rust: dense linear algebra, spectral signal processing, probability distributions, calculus/quadrature, optimization, splines, and quantitative finance"
+license = "Apache-2.0"
+repository = "https://github.com/globalflea/sarita-math"
+readme = "README.md"
+keywords = ["mathematics", "linear-algebra", "optimization", "statistics", "quantitative-finance"]
+categories = ["algorithms", "mathematics", "science"]
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib", "staticlib"]
+
+[dependencies]
+thiserror = "2.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# Only the synchronous parts (the generator, prefix sums): no Tokio.
+sarita-core = { git = "https://github.com/globalflea/sarita-core", tag = "v0.1.0", default-features = false }
+
+[lints.rust]
+unsafe_code = "deny"
+missing_docs = "warn"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = { level = "allow", priority = 0 }
+must_use_candidate = { level = "allow", priority = 0 }
+doc_markdown = { level = "allow", priority = 0 }
+cast_precision_loss = { level = "allow", priority = 0 }
+cast_possible_truncation = { level = "allow", priority = 0 }
+cast_sign_loss = { level = "allow", priority = 0 }
+cast_possible_wrap = { level = "allow", priority = 0 }
+missing_errors_doc = { level = "allow", priority = 0 }
+missing_panics_doc = { level = "allow", priority = 0 }
+similar_names = { level = "allow", priority = 0 }
+float_cmp = { level = "allow", priority = 0 }
+type_complexity = { level = "allow", priority = 0 }
+unnecessary_literal_bound = { level = "allow", priority = 0 }
+manual_let_else = { level = "allow", priority = 0 }
+return_self_not_must_use = { level = "allow", priority = 0 }
+redundant_closure_for_method_calls = { level = "allow", priority = 0 }
+needless_pass_by_value = { level = "allow", priority = 0 }
+many_single_char_names = { level = "allow", priority = 0 }
+cast_lossless = { level = "allow", priority = 0 }
+clone_on_copy = { level = "allow", priority = 0 }
+single_match_else = { level = "allow", priority = 0 }
+unreadable_literal = { level = "allow", priority = 0 }
+suboptimal_flops = { level = "allow", priority = 0 }
+imprecise_flops = { level = "allow", priority = 0 }
+needless_range_loop = { level = "allow", priority = 0 }
